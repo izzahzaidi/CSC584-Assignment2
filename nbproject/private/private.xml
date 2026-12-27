@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/izzah/OneDrive/Documents/NetBeansProjects/ProfileManagamentSystem/src/java/com/csc584/profile/ProfileServlet.java</file>
+            <file>file:/C:/Users/izzah/OneDrive/Documents/NetBeansProjects/ProfileManagamentSystem/src/java/com/csc584/profile/EditProfileServlet.java</file>
+            <file>file:/C:/Users/izzah/OneDrive/Documents/NetBeansProjects/ProfileManagamentSystem/src/java/com/csc584/profile/ProfileBean.java</file>
+            <file>file:/C:/Users/izzah/OneDrive/Documents/NetBeansProjects/ProfileManagamentSystem/src/java/com/csc584/profile/HtmlUtil.java</file>
+            <file>file:/C:/Users/izzah/OneDrive/Documents/NetBeansProjects/ProfileManagamentSystem/src/java/com/csc584/profile/ProfileDAO.java</file>
+            <file>file:/C:/Users/izzah/OneDrive/Documents/NetBeansProjects/ProfileManagamentSystem/web/index.html</file>
+            <file>file:/C:/Users/izzah/OneDrive/Documents/NetBeansProjects/ProfileManagamentSystem/src/java/com/csc584/profile/ViewProfilesServlet.java</file>
+            <file>file:/C:/Users/izzah/OneDrive/Documents/NetBeansProjects/ProfileManagamentSystem/src/java/com/csc584/profile/DeleteProfileServlet.java</file>
+            <file>file:/C:/Users/izzah/OneDrive/Documents/NetBeansProjects/ProfileManagamentSystem/web/editProfile.jsp</file>
+            <file>file:/C:/Users/izzah/OneDrive/Documents/NetBeansProjects/ProfileManagamentSystem/src/java/com/csc584/profile/DBUtil.java</file>
+            <file>file:/C:/Users/izzah/OneDrive/Documents/NetBeansProjects/ProfileManagamentSystem/web/viewProfiles.jsp</file>
+            <file>file:/C:/Users/izzah/OneDrive/Documents/NetBeansProjects/ProfileManagamentSystem/web/css/style.css</file>
+            <file>file:/C:/Users/izzah/OneDrive/Documents/NetBeansProjects/ProfileManagamentSystem/web/profile.jsp</file>
+        </group>
+    </open-files>
+</project-private>
